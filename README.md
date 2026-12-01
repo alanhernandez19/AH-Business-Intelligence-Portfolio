@@ -3,7 +3,7 @@
 **Alan Arturo Hernández Gutiérrez**  
 **Senior Business Intelligence · BI Reporting · Data Analytics · Modernización y automatización**
 
-> **Simplicidad a través de la elegancia.** La complejidad debe estar justificada por el problema; el valor se demuestra con información confiable, análisis comprensibles y decisiones de negocio.
+> **Elegancia a través de la simplicidad.** La complejidad debe estar justificada por el problema; el valor se demuestra con información confiable, análisis comprensibles y decisiones de negocio.
 
 ## Bienvenido
 
@@ -11,7 +11,7 @@ Este repositorio es el **punto de entrada al portafolio profesional AH**. Su fin
 
 Cuento con **más de siete años de experiencia** en reporting financiero, operativo y ejecutivo, automatización, análisis de datos y modernización de plataformas, en contextos de banca, telecomunicaciones, consultoría y manufactura.
 
-Mi especialidad no consiste en acumular herramientas ni en presentar todos los casos como proyectos de ciencia o ingeniería de datos: consiste en **conectar las necesidades empresariales con reglas de negocio, datos, indicadores y decisiones**.
+Mi especialidad es **conectar las necesidades empresariales con reglas de negocio, datos, indicadores y decisiones**.
 
 ## Propósito, misión y visión
 
@@ -43,7 +43,7 @@ Tres preguntas orientan cada desarrollo:
 2. **¿Qué información permiten sostener los datos y sus limitaciones?**
 3. **¿Qué solución puede construir, demostrar y mantener un especialista BI?**
 
-Los KPI se definen por su utilidad, disponibilidad de datos y reglas de cálculo; **no se inventarán cifras de rentabilidad, adquisición o ahorro** cuando no existan las variables necesarias. Los escenarios hipotéticos se identificarán expresamente.
+Los KPI se definen según las preguntas de negocio, las variables disponibles y sus reglas de cálculo. Los resultados observados y los escenarios hipotéticos se presentan por separado, con sus bases y supuestos.
 
 ## Herramientas
 
@@ -61,8 +61,8 @@ Los casos de analítica se abordan con identidad propia, objetivos empresariales
 
 ## Dos experiencias complementarias
 
-- **[Perfil interactivo AH — fuente HTML](docs/index.html):** extensión navegable de mi CV, con trayectoria, experiencia, mapa profesional, proyectos, demostraciones y PDF integrados. Se conserva el portal original con su diseño e interactividad.
-- **[Laboratorio BI AH — fuente HTML](docs/laboratorio-bi.html):** complemento técnico para comprender el método end-to-end, los criterios de calidad, las evidencias y las primeras líneas de proyectos.
+- **[Perfil interactivo AH — fuente HTML](docs/index.html):** extensión navegable de mi CV, con trayectoria, experiencia, mapa profesional, proyectos, demostraciones y PDF integrados. Incluye los recorridos en video de Inteligencia Aérea e Inteligencia Eólica, con la identidad AH compartida entre ambas páginas.
+- **[Laboratorio BI AH — fuente HTML](docs/laboratorio-bi.html):** complemento técnico para comprender el método end-to-end, los criterios de calidad, las evidencias y los cuatro casos publicados.
 
 **[Abrir portafolio profesional](https://alanhernandez19.github.io/AH-Business-Intelligence-Portfolio/)** · **[Explorar Laboratorio BI](https://alanhernandez19.github.io/AH-Business-Intelligence-Portfolio/laboratorio-bi.html)**
 
@@ -80,4 +80,5 @@ Los casos de analítica se abordan con identidad propia, objetivos empresariales
 
 ---
 
-**Más allá del dashboard: entender el problema, garantizar la calidad y habilitar decisiones.**
+**Más allá del dashboard: entender el problema, comprobar la calidad y habilitar decisiones.**
+

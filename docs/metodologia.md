@@ -4,7 +4,7 @@
 
 Desarrollar soluciones de **Business Intelligence con enfoque técnico-funcional**, ajustando las herramientas y el nivel de profundidad analítica al problema empresarial. La metodología permite comparar casos, comunicar decisiones y reutilizar prácticas sin imponer una arquitectura única.
 
-**Principio rector:** simplicidad a través de la elegancia. La metodología es común; el grado de implementación depende del problema, la calidad de los datos y el valor empresarial.
+**Principio rector:** elegancia a través de la simplicidad. La metodología es común; el grado de implementación depende del problema, la calidad de los datos y el valor empresarial.
 
 ## Etapas y evidencia mínima
 
@@ -49,3 +49,4 @@ La metodología reúne prácticas de reporting, modernización, automatización 
 ## Criterio de cierre
 
 Un caso solo está completo si sus datos son confiables, el análisis explota las oportunidades relevantes, sus KPI sostienen conclusiones útiles y los artefactos se pueden explicar y reproducir.
+

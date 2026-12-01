@@ -1,41 +1,46 @@
 # Identidad AH, web y medios del portafolio
 
-Esta guía establece la identidad visual y los formatos usados para presentar los proyectos de Business Intelligence AH.
+La identidad AH conecta el perfil profesional, el Laboratorio BI y los materiales de los proyectos.
 
 ## Diseño
 
-Los proyectos Power BI usarán como referencia una identidad AH con:
+La web utiliza encabezados azul marino, fondos claros y una trama de conexiones como recurso de marca. El logotipo AH mantiene sus colores originales.
 
-- Encabezado `#12263E`, navegación `#174A79`, acento `#248CDD` y fondo claro `#F3F7FC`.
-- Tipografía legible, navegación funcional, indicadores jerarquizados y visuales justificados.
-- El diseño se adapta al caso: no copiar páginas, medidas o filtros sin necesidad.
+- El azul identifica la marca y las acciones principales.
+- El turquesa, el ámbar y el violeta distinguen contenidos y etapas.
+- La trama aparece en las cabeceras y en secciones seleccionadas; las áreas de lectura mantienen fondos despejados.
+- El perfil y el laboratorio comparten estilos, navegación cruzada y tarjetas de video alineadas.
+- Las páginas se adaptan a escritorio y móvil. Los controles incluyen foco visible y navegación por teclado.
 
-La identidad web AH emplea una variante **oscura** (fondo `#071323`, superficies `#0E2136`, acento `#4CBBFF`). El nuevo portal adopta esta identidad como base y puede evolucionar sin afectar los formatos de Power BI.
+Los informes Power BI mantienen su diseño por proyecto. La referencia de marca combina encabezado azul marino, navegación azul, acentos de color y cuerpo claro; la web tiene una composición propia para presentar trayectoria, proyectos y recursos.
 
-## Qué podrá consultar un visitante
+## Formatos disponibles
 
-| Formato | Visualización prevista |
+| Formato | Uso |
 | --- | --- |
-| **HTML/CSS/JS** | Perfil interactivo y Laboratorio BI publicados con GitHub Pages |
-| **PDF** | Vista de dashboards y resúmenes ejecutivos dentro del navegador |
-| **PNG/JPG** | Infografías y capturas dentro de README, galerías y página web |
-| **Notebook** | Código, exploraciones y resultados legibles en GitHub |
-| **PBIP** | Archivos de proyecto para apertura en Power BI Desktop; **no** se ejecutan dentro de GitHub |
-| **CSV y otros datos** | Descarga/reproducción solamente tras verificar permisos y privacidad |
+| **HTML/CSS/JavaScript** | Perfil interactivo y Laboratorio BI en GitHub Pages |
+| **MP4** | Recorridos de Inteligencia Aérea e Inteligencia Eólica, reproducidos desde ambas páginas |
+| **PDF** | Reportes y resúmenes ejecutivos para consulta |
+| **PNG/JPG/SVG** | Capturas, logotipo e ilustraciones de marca |
+| **Notebook** | Código, exploraciones y resultados de los proyectos |
+| **PBIP** | Proyectos editables para Power BI Desktop |
+| **CSV y otros datos** | Fuentes y salidas disponibles según las condiciones de cada proyecto |
 
-Para el futuro sitio web se preferirá **HTML, CSS y JavaScript sencillos**, reutilizando principios visuales existentes sin incorporar frameworks innecesarios.
+Los videos muestran la interacción grabada. Los PDF presentan una vista estática del reporte. Los proyectos Power BI se abren en Desktop; no se ejecutan dentro de GitHub.
 
-## Reglas
+## Contenido y publicación
 
-- La galería mostrará únicamente casos y materiales **revisados y autorizados**.
-- Los PDF e infografías deben ser legibles, accesibles y coherentes con el análisis documentado.
-- Los recursos con datos sensibles o derechos restringidos no se incorporan al repositorio público.
-- No prometer dashboards interactivos desde PDF; Power BI embebido requerirá una evaluación separada de privacidad y licencias.
-- Cada actualización web conserva navegación, enlaces y consistencia visual con la identidad AH.
+- Los materiales públicos respetan la procedencia de los datos y las condiciones de uso de cada fuente.
+- La experiencia profesional se describe sin exponer datos, código ni reglas confidenciales de las organizaciones.
+- Las capturas, los reportes y sus textos corresponden al alcance documentado de cada caso.
+- Los enlaces a proyectos completos se distinguen de los recorridos en video.
 
 ## Estructura web
 
-- [`index.html`](index.html): perfil, experiencia, mapa profesional, demostraciones y contacto.
-- [`laboratorio-bi.html`](laboratorio-bi.html): metodología, evidencias, proyectos, herramientas y criterios de calidad.
+- [`index.html`](index.html): trayectoria, experiencia, mapa profesional, proyectos, videos y CV.
+- [`laboratorio-bi.html`](laboratorio-bi.html): metodología, cuatro casos publicados, evidencias y recursos técnicos.
+- [`identidad.css`](identidad.css): estilos compartidos y adaptaciones para móvil.
+- `assets/`: capturas, videos, trama de marca y `logo-ah.png`, la imagen original utilizada en los tableros.
 
-Ambas páginas comparten identidad AH y navegación cruzada.
+Las páginas utilizan HTML, CSS y JavaScript sin frameworks. El CV está integrado en el portafolio. La cabecera y el favicon usan la imagen original del monograma, con sus colores y proporciones. El pie reúne los enlaces, un trazo que responde al cursor y al teclado, y el monograma como marca de agua tenue.
+

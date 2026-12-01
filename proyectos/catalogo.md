@@ -16,3 +16,8 @@ Los siguientes proyectos reúnen investigación, preparación de datos, modelos 
 Cada carpeta contiene un `README.md` con el problema de negocio, la arquitectura, las métricas, las decisiones técnicas, los resultados y los pasos de ejecución. Los directorios `notebooks/`, `powerbi/`, `data/`, `docs/` y `reports/` reúnen el material correspondiente según cada caso.
 
 La [metodología AH](../docs/metodologia.md) y los [criterios de calidad](../docs/criterios-calidad.md) explican el enfoque aplicado a los proyectos del portafolio.
+
+## Recorridos en video
+
+El [portafolio](../docs/index.html#en-accion) y el [Laboratorio BI](../docs/laboratorio-bi.html#en-accion) incluyen demostraciones de **Inteligencia Aérea** e **Inteligencia Eólica**. Los videos muestran la navegación y los objetos personalizados de los informes. Los paquetes completos de ambos proyectos no forman parte de este catálogo.
+

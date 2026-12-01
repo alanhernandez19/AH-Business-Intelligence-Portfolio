@@ -2,8 +2,7 @@
 
 ## Lista de verificación por caso
 
-- [ ] Problema y objetivos de negocio claramente definidos.
-- [ ] Contexto, problema, decisiones y objetivos claramente definidos.
+- [ ] Contexto, problema, objetivos y decisiones de negocio definidos.
 - [ ] Fuentes, granularidad, esquema, fechas, unidades y limitaciones documentadas.
 - [ ] Perfilado de **todas** las variables y selección razonada de oportunidades analíticas.
 - [ ] Diccionario de KPI: definición, fórmula, filtros, fuente e interpretación.
@@ -30,3 +29,4 @@ Cada caso debe contar con evidencia propia y controles adecuados a sus fuentes, 
 ## Definición de terminado
 
 Un proyecto solo se publica como caso completado cuando es **reproducible, trazable, analíticamente pertinente, visualmente comprensible, justificable ante negocio y seguro para su publicación**.
+
